@@ -6,7 +6,7 @@ app.get('/', (req, res) => {
   res.json({
     name: 'Hari',
     role: 'Senior Software Engineer',
-    message: 'Hello from my first API'
+    message: 'Version 2 branch'
   });
 });
 
